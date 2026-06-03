@@ -18,5 +18,8 @@ Thumbs.db
 # Local tool marker
 .codex
 
+# Local smoke-test artifacts
+results/world_model_smoke/
+
 # Windows zone identifier artifacts
 *:Zone.Identifier
